@@ -4,7 +4,7 @@
   "name": "chiaki-ng",
   "description": "Use PlayStation Remote Play from Linux.",
   "version": "1.10.0",
-  "image": "ghcr.io/containerpak/chiaki-ng@sha256:175c69bc66b1ca7d8361f5120f8f2686ed20612268cbadae3b258965e48dbb35",
+  "image": "ghcr.io/containerpak/chiaki-ng@sha256:cd1dbf354dff35838890ccc2d600f1ea670617edecb958ba5238b60e559aad5b",
   "binaries": [
     "/usr/bin/chiaki-ng"
   ],
